@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.1
+**2015-Sep-01**
+
+Added the ability to override default logger
+
+*Details:*
+
+Callers can now use their own logger and filter messages as they want.
+
+
 # v1.2.0
 Added EditEvent.pure_comments generator
 
@@ -40,6 +50,8 @@ Provides standard editorial utilities through Timecode and EditList classes
 
 # v0.0.0
 Initial implementation
+
+
 
 
 
