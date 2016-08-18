@@ -10,7 +10,9 @@ Improved EDL parsing
 
 *Details:*
 
-Improved EDL parsing
+* A `BadFrameRateError` exception is now raised if a timecode is invalid for the frame rate used to parse an EDL file.
+* `UnsupportedEDLFeature`, `BadBLError`, `BadDropFrameError` exceptions are now raised if a parsed EDL contains unsupported features.
+* Comment lines without a leading `*` are now supported. 
 
 
 # v1.2.6
@@ -90,7 +92,6 @@ Provides standard editorial utilities through Timecode and EditList classes
 
 # v0.0.0
 Initial implementation
-
 
 
 
