@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2016-Oct-29**
+
+Adds drop frame support to the timecode and edl modules for 29.97 and 59.94 frame rates.
+
+*Details:*
+
+Drop frame can be designated by using a drop_frame parameter and/or by using drop frame notation in the timecode string (using ; , or . as the delimited between seconds and frames). Calculations to and from frames take drop frame into account and adjust the results as needed. Several good reference websites are in the docs as well as additional information.
+
+
 # v1.3.1
 **2016-Sep-06**
 
@@ -102,6 +112,8 @@ Provides standard editorial utilities through Timecode and EditList classes
 
 # v0.0.0
 Initial implementation
+
+
 
 
 
